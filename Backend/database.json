@@ -1,0 +1,284 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nguyễn Văn Admin",
+      "username": "admin",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Trần Thị Khách",
+      "username": "user1",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "u3",
+      "name": "Lê Văn Người Mua",
+      "username": "user2",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "c398f64f-d8d6-4d24-ab6a-2e66d9d90612",
+      "name": "Đào Quốc Đạt",
+      "username": "datdao07092003",
+      "password": "datdao07092003@",
+      "role": "user"
+    },
+    {
+      "id": "9c4df2c2-08b1-43f3-8dd9-dc0ec68cd991",
+      "name": "Trần Văn Bảo",
+      "username": "tranbao22122003",
+      "password": "tranbao22122003@",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Nike Air Force 1",
+      "description": "Đôi giày sneaker cổ điển, thiết kế tối giản, dễ phối đồ, mang lại sự thoải mái khi di chuyển.",
+      "price": 2500000,
+      "stock": 9,
+      "createdBy": "u1",
+      "createdAt": "2024-07-01T09:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/30/8d/16/308d169c73787cf18ba18fcfa80a0a85.jpg",
+      "image": "https://i.pinimg.com/736x/ad/7e/59/ad7e59893229fbc8f63bf20c520e42e9.jpg"
+    },
+    {
+      "id": "p2",
+      "name": "Adidas Ultraboost",
+      "description": "Giày chạy bộ hiệu năng cao, công nghệ Boost mang lại cảm giác đàn hồi và êm ái.",
+      "price": 3200000,
+      "stock": 6,
+      "createdBy": "u1",
+      "createdAt": "2024-07-02T10:30:00.000Z",
+      "thumbnail": "https://i.pinimg.com/736x/39/db/71/39db717a087f42ee7d9041e496f58ff6.jpg",
+      "image": "https://i.pinimg.com/1200x/57/30/38/573038def0fd3e3d63e32fd9e27786f6.jpg"
+    },
+    {
+      "id": "p3",
+      "name": "Converse Chuck Taylor All Star",
+      "description": "Giày vải cao cổ huyền thoại, phong cách streetwear trẻ trung, phù hợp đi học hoặc đi chơi.",
+      "price": 1500000,
+      "stock": 9,
+      "createdBy": "u1",
+      "createdAt": "2024-07-03T14:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/736x/71/f0/db/71f0db5e25de58caabbaae9c72809bda.jpg",
+      "image": "https://i.pinimg.com/1200x/67/69/fb/6769fb7bec5d8c9658dc3709ec151c40.jpg"
+    },
+    {
+      "id": "p4",
+      "name": "Puma RS-X",
+      "description": "Thiết kế cá tính, màu sắc nổi bật, đệm êm ái cho trải nghiệm thoải mái cả ngày dài.",
+      "price": 2800000,
+      "stock": 11,
+      "createdBy": "u1",
+      "createdAt": "2024-07-04T09:15:00.000Z",
+      "thumbnail": "https://i.pinimg.com/736x/e2/06/b8/e206b8e8a6e160eab68e5aad8df999ed.jpg",
+      "image": "https://i.pinimg.com/1200x/fd/c7/69/fdc7699cf4460ea63cbd91d5d4fa87d7.jpg"
+    },
+    {
+      "id": "p5",
+      "name": "Vans Old Skool",
+      "description": "Đôi giày skate cổ điển, mang lại sự thoải mái và phong cách retro, dễ phối với mọi trang phục.",
+      "price": 1800000,
+      "stock": 7,
+      "createdBy": "u1",
+      "createdAt": "2024-07-05T10:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/ae/0e/47/ae0e4762a8a85cf5d24829902aa524cf.jpg",
+      "image": "https://i.pinimg.com/736x/64/a1/48/64a148e36f10b047999de47d64bbbbaa.jpg"
+    },
+    {
+      "id": "p6",
+      "name": "New Balance 530",
+      "description": "Giày sneaker cao cấp với thiết kế hiện đại, hỗ trợ êm ái cho bàn chân.",
+      "price": 3500000,
+      "stock": 10,
+      "createdBy": "u1",
+      "createdAt": "2024-07-06T11:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/736x/2d/57/90/2d5790809d4e136fa1fed2dc0de0168c.jpg",
+      "image": "https://i.pinimg.com/736x/67/55/78/6755780a13c969b374c5b98f75c49620.jpg"
+    },
+    {
+      "id": "p7",
+      "name": "Asics Court MZ ",
+      "description": "Giày chạy bộ với công nghệ Gel, mang lại sự ổn định và thoải mái cho người chạy.",
+      "price": 3000000,
+      "stock": 7,
+      "createdBy": "u1",
+      "createdAt": "2024-07-07T12:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/736x/7e/da/16/7eda16b65dfbc1847357344165c6b94a.jpg",
+      "image": "https://i.pinimg.com/1200x/f3/62/a5/f362a5485ccc7ffc7cb26292d724a656.jpg"
+    },
+    {
+      "id": "p8",
+      "name": "Reebok Classic Leather",
+      "description": "Giày da cổ điển, phong cách đơn giản nhưng tinh tế, phù hợp với mọi dịp.",
+      "price": 2000000,
+      "stock": 14,
+      "createdBy": "u1",
+      "createdAt": "2024-07-08T13:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/b0/fb/f3/b0fbf3d3fd09ea4f2f758e1c5e03454c.jpg",
+      "image": "https://i.pinimg.com/1200x/d2/34/b9/d234b93477e573d55b4362dded8ce8fb.jpg"
+    },
+    {
+      "id": "p9",
+      "name": "Jordan 1 Retro High",
+      "description": "Giày bóng rổ cổ điển, phong cách streetwear.",
+      "price": 3400000,
+      "stock": 6,
+      "createdBy": "u1",
+      "createdAt": "2024-07-09T14:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/0e/4c/e2/0e4ce2919f249a9683581fbab9147c45.jpg",
+      "image": "https://i.pinimg.com/1200x/d6/b4/4c/d6b44ca785b0ee580272dd47d3f1ee2b.jpg"
+    },
+    {
+      "id": "p10",
+      "name": "Nike Dunk Low",
+      "description": "Giày sneaker phong cách retro, nhẹ và thoải mái cho sử dụng hàng ngày.",
+      "price": 2200000,
+      "stock": 11,
+      "createdBy": "u1",
+      "createdAt": "2024-07-10T15:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/fd/5e/d7/fd5ed757deb1e4e6f6e6650395804106.jpg",
+      "image": "https://i.pinimg.com/736x/5b/05/36/5b0536f11830fa118be6c4dcec938c6a.jpg"
+    },
+    {
+      "id": "p11",
+      "name": "Puma Future Rider",
+      "description": "Giày sneaker với công nghệ React, mang lại sự êm ái và phong cách hiện đại.",
+      "price": 2700000,
+      "stock": 8,
+      "createdBy": "u1",
+      "createdAt": "2024-07-11T16:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/736x/9a/e6/5c/9ae65c2b025cf76d7036a73a599bdf60.jpg",
+      "image": "https://i.pinimg.com/1200x/1f/b0/ae/1fb0ae41715ebd353b4ad700383e0452.jpg"
+    },
+    {
+      "id": "p12",
+      "name": "Adidas Stan Smith",
+      "description": "Giày sneaker cổ điển với thiết kế tối giản, dễ phối đồ, phù hợp mọi lứa tuổi.",
+      "price": 1900000,
+      "stock": 13,
+      "createdBy": "u1",
+      "createdAt": "2024-07-12T17:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/ff/56/a5/ff56a5c9877ef24ea97fcf369a90b62c.jpg",
+      "image": "https://i.pinimg.com/736x/c9/86/cc/c986cc05464a34b4bdc892c2cfa38010.jpg"
+    },
+    {
+      "id": "p13",
+      "name": "Vans Sk8-Hi",
+      "description": "Giày skate cao cổ, phong cách retro.",
+      "price": 1600000,
+      "stock": 10,
+      "createdBy": "u1",
+      "createdAt": "2024-07-13T18:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/7a/80/8d/7a808da40e15575b8042aabeb1ab3c75.jpg",
+      "image": "https://i.pinimg.com/736x/2c/ab/6a/2cab6a53b6a8d514c921fa79cfac2436.jpg"
+    },
+    {
+      "id": "p14",
+      "name": "Jordan 4 Retro",
+      "description": "Giày bóng rổ cổ điển, phối màu nổi bật, streetwear.",
+      "price": 2100000,
+      "stock": 9,
+      "createdBy": "u1",
+      "createdAt": "2024-07-14T19:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/736x/8e/30/63/8e3063ed579accad39e82870435754f1.jpg",
+      "image": "https://i.pinimg.com/1200x/c6/0c/a4/c60ca4de33702022df1d2c39c6caa122.jpg"
+    },
+    {
+      "id": "p15",
+      "name": "Adidas NMD R1",
+      "description": "Sneaker phong cách urban, đệm Boost êm ái, nhẹ nhàng.",
+      "price": 1700000,
+      "stock": 12,
+      "createdBy": "u1",
+      "createdAt": "2024-07-15T20:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/3c/9f/ad/3c9fad3193e4f9e3b100653c753ffaad.jpg",
+      "image": "https://i.pinimg.com/1200x/a1/22/83/a122831c886ab64b1750be43bed9b151.jpg"
+    },
+    {
+      "id": "p16",
+      "name": "Adidas Samba",
+      "description": "Giày đế bệt với phong cách retro,phù hợp với đi lifestyle hàng ngày",
+      "price": 3100000,
+      "stock": 7,
+      "createdBy": "u1",
+      "createdAt": "2024-07-16T21:00:00.000Z",
+      "thumbnail": "https://i.pinimg.com/1200x/ff/a7/1a/ffa71aab78b90f9db823291d211f948f.jpg",
+      "image": "https://i.pinimg.com/736x/c5/a7/01/c5a701b6043104e46ecadd852fd404c3.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "8ec7c4f6-a8e2-45bb-a281-394626583a6c",
+      "userId": "c398f64f-d8d6-4d24-ab6a-2e66d9d90612",
+      "status": "pending",
+      "items": [
+        {
+          "productId": "p2",
+          "quantity": 1,
+          "price": 3200000
+        }
+      ],
+      "createdAt": "2025-08-27T02:08:34.755Z"
+    },
+    {
+      "id": "349f2057-f9ab-4a9e-abbe-ea2b32eb6247",
+      "userId": "c398f64f-d8d6-4d24-ab6a-2e66d9d90612",
+      "status": "cancelled",
+      "items": [
+        {
+          "productId": "p7",
+          "quantity": 4,
+          "price": 3000000
+        }
+      ],
+      "createdAt": "2025-08-27T02:10:19.535Z"
+    },
+    {
+      "id": "10f6cfc4-5aac-414e-bca4-ef365ce6c4be",
+      "userId": "c398f64f-d8d6-4d24-ab6a-2e66d9d90612",
+      "status": "delivered",
+      "items": [
+        {
+          "productId": "p2",
+          "quantity": 1,
+          "price": 3200000
+        }
+      ],
+      "createdAt": "2025-08-27T05:24:11.908Z"
+    },
+    {
+      "id": "cc093552-7b40-4ec8-98c1-6060585fbbad",
+      "userId": "c398f64f-d8d6-4d24-ab6a-2e66d9d90612",
+      "status": "pending",
+      "items": [
+        {
+          "productId": "p5",
+          "quantity": 2,
+          "price": 1800000
+        }
+      ],
+      "createdAt": "2025-08-27T06:20:02.530Z"
+    },
+    {
+      "id": "40bf892f-7884-4208-9167-5c085b8bf7d9",
+      "userId": "c398f64f-d8d6-4d24-ab6a-2e66d9d90612",
+      "status": "cart",
+      "items": [
+        {
+          "productId": "p8",
+          "quantity": 1,
+          "price": 2000000
+        }
+      ],
+      "createdAt": "2025-08-27T06:36:47.066Z"
+    }
+  ]
+}
